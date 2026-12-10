@@ -1,8 +1,6 @@
 # 🚀 Hi, I'm Lucas Thomaz!
 ### **Full Stack Software Engineer & Software Architect**
-
 > *Transforming complex software problems into efficient, scalable, and high-performance solutions — from bare metal (low-level) to the cloud.*
-
 
 ---
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](http://linkedin.com/in/lucasmrthomaz)
@@ -14,6 +12,11 @@
 > - Other code / software (https://github.com/EcossistemaTHZ)
 
 ---
+
+### Actual Leading Projects (Top 10)
+- EcoLLM : Token-Saver for Antigravity. - https://github.com/lucasmrthomaz/#
+- THZ-REX : Complete plugin for Antigravity, for Advanced REx purposes. - https://github.com/lucasmrthomaz/#
+
 
 ## 🎯 About Me & Value Proposition
 
